@@ -1,12 +1,17 @@
+// import tailwindcss from '@tailwindcss/vite'
+// import react from '@vitejs/plugin-react'
+// import { defineConfig } from 'vite'
+
+// export default defineConfig({
+//   base: '/maa-tarini-engineering/',
+//   plugins: [react(), tailwindcss()],
+// })
+
 import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
-// https://vite.dev/config/
 export default defineConfig({
-  // devtools: {
-  //   // Remove this `apply` property to enable devtools for build as well
-  //   apply: 'serve',
-  // },
+  base: '/MAA-TARINI-ENGINEERING/',
   plugins: [react(), tailwindcss()],
 })
