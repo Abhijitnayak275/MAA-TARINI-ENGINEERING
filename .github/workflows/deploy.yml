@@ -1,10 +1,9 @@
-name: Deploy Vite React Website
+name: Deploy Website
 
 on:
   push:
     branches:
       - main
-
   workflow_dispatch:
 
 permissions:
@@ -33,10 +32,10 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Build Vite project
+      - name: Build
         run: npm run build
 
-      - name: Upload dist folder
+      - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
@@ -50,6 +49,6 @@ jobs:
     needs: build
 
     steps:
-      - name: Deploy website
+      - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
